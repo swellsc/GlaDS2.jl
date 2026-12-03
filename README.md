@@ -23,8 +23,7 @@ Still at the Julia prompt, run "main.jl" to reproduce all results:
 
 Health warning: this will take a long time to complete.
 
-The `main.jl` file is documented and only some of the simulations can be run by extracting the
-relevant parts.
+The `main.jl` file is documented and runs the full set of simulations. It is also possible to run selected subsets individually by extracting the relevant parts.
 
 ## Data from 2012 models and original GlaDS
 
