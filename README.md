@@ -30,7 +30,7 @@ relevant parts.
 
 Note that the directory "input/" contains data from Schoof et al. (2012) and Hewitt et al. (2012), to which we compare some of our model results. 
 
-The scripts used to obtain the GlaDS (Werder et al., 2013) results are included in the directory "original-glads-comparison/". The GlaDS output to which whe compare our results can be downloaded from: https://doi.org/10.5281/zenodo.24787018 (note the linked file should then be placed into the sub-directory "original-glads-comparison/output/").
+The scripts used to obtain the GlaDS (Werder et al., 2013) results are included in the directory "original-glads-comparison/". The GlaDS output to which we compare our results can be downloaded from: https://doi.org/10.5281/zenodo.24787018 (note the linked file should then be placed into the sub-directory "original-glads-comparison/output/").
 
 ## Bedmachine data
 
