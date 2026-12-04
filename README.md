@@ -1,6 +1,7 @@
 # GlaDS2.jl
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24825270.svg)](https://doi.org/10.5281/zenodo.24825270)
 
-This repo includes the code that produced the simulations in "GlaDS-2: modeling subglacial drainage including ice uplift and free-surface flow in two dimensions".
+This repo includes the code that produced the simulations in the manuscript "GlaDS-2: modeling subglacial drainage including ice uplift and free-surface flow in two dimensions".
 
 ## Install and run
 
