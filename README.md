@@ -26,6 +26,14 @@ Health warning: this will take a long time to complete.
 
 The `main.jl` file is documented and runs the full set of simulations. It is also possible to run selected subsets individually by extracting the relevant parts.
 
+## Synthetic flowline showcase
+
+A standalone, transversely uniform experiment inspired by `G2.jpg` is in
+[`showcase/`](showcase/README.md): mountain, grounded glacier, inland lake,
+ice shelf and open ocean. It uses the real-topography experiment's physics and
+sea-level storage boundary condition, with an allocation-free 1D reduction.
+See its README for running, geometry controls, validation and convergence checks.
+
 ## Data from 2012 models and original GlaDS
 
 Note that the directory "input/" contains data from Schoof et al. (2012) and Hewitt et al. (2012), to which we compare some of our model results. 
