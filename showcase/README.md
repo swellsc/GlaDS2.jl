@@ -14,8 +14,8 @@ topography data are needed.
 
 Edit `days = 100` and `filled_lake = true` in the simulation script. The
 latter initializes only the inland lake at 101 m hydraulic head. The model
-then runs forward freely. The result is a snapshot, not a steady-state claim.
+then runs forward freely. The result is a snapshot but close to steady state.
 Move or delete `output/blog.jld2` before saving a new run.
 
-Figures go to `output/blog/`. The seven schematic insets are drawn with
-Makie in `inset_plots.jl`; no additional SVG renderer is needed.
+Figures go to `output/blog/`, with outputs of several different setups.
+

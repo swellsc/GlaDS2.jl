@@ -1,7 +1,14 @@
 # GlaDS2.jl
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24825270.svg)](https://doi.org/10.5281/zenodo.24825270)
+[Publication in The Cryosphere](https://doi.org/10.5194/tc-20-7531-2026)
 
 This repo includes the code that produced the simulations in the manuscript "GlaDS-2: modeling subglacial drainage including ice uplift and free-surface flow in two dimensions".
+
+## Showcase
+
+![Showcase of GlaDS2 capabilities](showcase/output/blog/blog-7-f150.png)
+
+Example simulation of a tidewater glacier (details in [`showcase/`](showcase/README.md)), the simulation domain spans the whole x-axis, i.e. also ice free and ocean regions. Insets show the drainage system configuration at that location. This simulation is effectively 1D with only two grid cells in the y-direction but note that GlaDS2 is a fully 2D model.
 
 ## Install and run
 
@@ -25,14 +32,6 @@ Still at the Julia prompt, run "main.jl" to reproduce all results:
 Health warning: this will take a long time to complete.
 
 The `main.jl` file is documented and runs the full set of simulations. It is also possible to run selected subsets individually by extracting the relevant parts.
-
-## Synthetic flowline showcase
-
-A standalone, transversely uniform experiment inspired by `G2.jpg` is in
-[`showcase/`](showcase/README.md): mountain, grounded glacier, inland lake,
-ice shelf and open ocean. It uses the real-topography experiment's physics and
-sea-level storage boundary condition, with an allocation-free 1D reduction.
-See its README for running, geometry controls, validation and convergence checks.
 
 ## Data from 2012 models and original GlaDS
 
