@@ -298,7 +298,7 @@ eos_pw(h, H, hᵍ, Δh, ρⁱg) = H.*ρⁱg .* clamp.((h .- hᵍ) ./ Δh, 0, 1)
         dt_adv_n = min(dx, dy) / 2V_eff_n
         dt = min(dt_diff_ou, dt_diff_n, dt_adv_ou, dt_adv_n) / 1.1
 
-        @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * (-(Qx[2:end, :] - Qx[1:end-1, :]) / dx /dy - (Qy[:, 2:end] - Qy[:, 1:end-1]) / dy / dx + (.5 * ((Ξx[1:end-1, :] + Ξx[2:end, :] + Πx[1:end-1, :] + Πx[2:end, :]) / dy + (Ξy[:, 1:end-1] + Ξy[:, 2:end] + Πy[:, 1:end-1] + Πy[:, 2:end])) / dx) / (ρʷ*L))  + (H>0) * m )
+        @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * (-(Qx[2:end, :] - Qx[1:end-1, :]) / dx /dy - (Qy[:, 2:end] - Qy[:, 1:end-1]) / dy / dx + (.5 * ((Ξx[1:end-1, :] + Ξx[2:end, :] + Πx[1:end-1, :] + Πx[2:end, :]) / dy + (Ξy[:, 1:end-1] + Ξy[:, 2:end] + Πy[:, 1:end-1] + Πy[:, 2:end]) / dx)) / (ρʷ*L))  + (H>0) * m )
         
         # prescribing sea-level BCs
         h[1, :][sl_left]    .= -B[1, :][sl_left]

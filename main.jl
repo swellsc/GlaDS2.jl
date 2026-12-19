@@ -101,17 +101,17 @@ t_end_days = 200
 k = 5e-3
 file_end_str = "_5e-3k"
 include("glads2_synth_nolake.jl")
-include("glads2_synth_gslake_blisterseries_evs.jl")
+include("glads2_synth_gslake_blisterseries_k.jl")
 
 k = 1e-2
 file_end_str = "_1e-2k"
 include("glads2_synth_nolake.jl")
-include("glads2_synth_gslake_blisterseries_evs.jl")
+include("glads2_synth_gslake_blisterseries_k.jl")
 
 k = 2e-2
 file_end_str = "_2e-2k"
 include("glads2_synth_nolake.jl")
-include("glads2_synth_gslake_blisterseries_evs.jl")
+include("glads2_synth_gslake_blisterseries_k.jl")
 
 # plot all
 include("plot_blisterseries_k.jl")

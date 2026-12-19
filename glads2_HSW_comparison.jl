@@ -251,7 +251,7 @@ save_output = true
         if sheetonly
             @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * m )
         else
-            @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * (-(Qx[2:end, :] - Qx[1:end-1, :]) / dx /dy - (Qy[:, 2:end] - Qy[:, 1:end-1]) / dy / dx + (.5 * ((Ξx[1:end-1, :] + Ξx[2:end, :] + Πx[1:end-1, :] + Πx[2:end, :]) / dy + (Ξy[:, 1:end-1] + Ξy[:, 2:end] + Πy[:, 1:end-1] + Πy[:, 2:end])) / dx) / (ρʷ*L))  + (H>0) * m )
+            @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * (-(Qx[2:end, :] - Qx[1:end-1, :]) / dx /dy - (Qy[:, 2:end] - Qy[:, 1:end-1]) / dy / dx + (.5 * ((Ξx[1:end-1, :] + Ξx[2:end, :] + Πx[1:end-1, :] + Πx[2:end, :]) / dy + (Ξy[:, 1:end-1] + Ξy[:, 2:end] + Πy[:, 1:end-1] + Πy[:, 2:end]) / dx)) / (ρʷ*L))  + (H>0) * m )
         end
 
         # safety net to avoid overshooting to < 0 by large dt

@@ -243,7 +243,7 @@ eos_pw(h, H, hᵍ, Δh, ρⁱg) = H.*ρⁱg .* clamp.((h .- hᵍ) ./ Δh, 0, 1)
         dt = min(dt_diff_ou, dt_diff_n, dt_adv_ou, dt_adv_n) / 1.1
         dt = min(dt, dt_vis)
 
-        @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * (-(Qx[2:end, :] - Qx[1:end-1, :]) / dx /dy - (Qy[:, 2:end] - Qy[:, 1:end-1]) / dy / dx + (.5 * ((Ξx[1:end-1, :] + Ξx[2:end, :] + Πx[1:end-1, :] + Πx[2:end, :]) / dy + (Ξy[:, 1:end-1] + Ξy[:, 2:end] + Πy[:, 1:end-1] + Πy[:, 2:end])) / dx) / (ρʷ*L))  + (H>0) * m)
+        @. h += dt * ( - (qx[2:end, :] - qx[1:end-1, :]) / dx - (qy[:, 2:end] - qy[:, 1:end-1]) / dy + (H>0) * (-(Qx[2:end, :] - Qx[1:end-1, :]) / dx /dy - (Qy[:, 2:end] - Qy[:, 1:end-1]) / dy / dx + (.5 * ((Ξx[1:end-1, :] + Ξx[2:end, :] + Πx[1:end-1, :] + Πx[2:end, :]) / dy + (Ξy[:, 1:end-1] + Ξy[:, 2:end] + Πy[:, 1:end-1] + Πy[:, 2:end]) / dx)) / (ρʷ*L))  + (H>0) * m)
 
         # safety net to avoid overshooting to < 0 by large dt 
         @. h = max(h, 0)
